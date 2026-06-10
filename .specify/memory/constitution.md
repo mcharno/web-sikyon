@@ -1,6 +1,6 @@
 # web-sikyon Constitution
 
-> This constitution **extends** the [infra-k8s primary constitution](../../infra-k8s/.specify/memory/constitution.md). All principles defined there — GitOps, sealed secrets, network policies, resource constraints, security defaults, clean code, documentation, and changelog — apply here in full. This document adds what is specific to this repo.
+> This constitution **extends** the [infra-k8s primary constitution](https://github.com/mcharno/infra-k8s/blob/main/.specify/memory/constitution.md). All principles defined there — GitOps, sealed secrets, network policies, resource constraints, security defaults, clean code, documentation, and changelog — apply here in full. This document adds what is specific to this repo.
 
 ## I. This App Has a Defined Scope
 
